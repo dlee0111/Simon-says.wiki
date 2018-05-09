@@ -5,3 +5,4 @@ to the arduino, once a button is pressed
 it will make a noise unique to its led
 pin.
 
+look at Simon-says/buzzer.png for image.
